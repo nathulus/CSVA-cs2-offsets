@@ -1,0 +1,9 @@
+{
+  "format": "CSVA-sealed-v1",
+  "updated_utc": "2026-12-23T00:30:34.032081+00:00",
+  "files_inside": [
+    "offsets.json",
+    "client_dll.json",
+    "buttons.json"
+  ]
+}
